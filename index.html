@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<!--
+West Valley Tree Service LLC, Yakima WA. Spec demo by Foresight Productions.
+Idea: the job in three pictures. A tall thing stands in the yard, it comes down, and you get your sky back.
+Motion verb: fell.
+Signature moment: the word TALL stands as high as the screen in real bark. A saw runs through its base, the letters go over one after another, get hauled off, and only stumps and a wide open sky are left. Then the stumps are ground away too.
+Material: the bark is cut from their own photo of a big removal. The lawn and sky are their own photo.
+Fonts: Bevan, a slab face with feet like tree roots, over Cabin.
+Color strategy: the page is the blue of the sky you get back. Forest ink, sawdust for anything you press.
+Palette, OKLCH: sky .80 .085 238 / pale sky .915 .038 235 / forest .27 .05 155 / sawdust .85 .10 82 / leaf .52 .11 140.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>West Valley Tree Service, Yakima. Tall trees come down</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Tree removal, trimming, stump grinding, shrubs and arbs, and snow plowing around Yakima. Free estimates, veterans 10% off. Call or text (509) 961-5496.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#8fc3ea">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="West Valley Tree Service">
+<meta property="og:title" content="Tall trees come down. West Valley Tree Service, Yakima">
+<meta property="og:description" content="Removal, trimming, stumps, shrubs and arbs. Measure your tree by its shadow and ask for a free estimate.">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-westvalleytree/">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-westvalleytree/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The word TALL in real tree bark, standing on a green lawn under a blue sky">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tall trees come down. West Valley Tree Service, Yakima">
+<meta name="twitter:description" content="Removal, trimming, stumps, shrubs and arbs. Measure your tree by its shadow and ask for a free estimate.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-westvalleytree/assets/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"West Valley Tree Service LLC","url":"https://westvalleytreeservicellc.com/","telephone":"+1-509-961-5496","email":"westvalleytreeservicellc@gmail.com","address":{"@type":"PostalAddress","streetAddress":"190 Lynch Rd","addressLocality":"Yakima","addressRegion":"WA","addressCountry":"US"},"areaServed":["Yakima","West Valley","Union Gap","Selah","Naches","Toppenish","Wapato"],"description":"Tree removal, trimming, pruning, stump grinding, shrub and arb trimming and removal, snow plowing"}
+</script>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className='cine'</script>
+<link rel="preload" as="image" href="assets/pword.webp" media="(max-width:900px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/dword.webp" media="(min-width:901px)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bevan&amp;family=Cabin:wght@500;600;700&amp;display=swap">
+<style>
+:root{--sky:oklch(.80 .085 238);--pale:oklch(.915 .038 235);--ink:oklch(.27 .05 155);--ink2:oklch(.335 .055 153);--saw:oklch(.85 .10 82);--leaf:oklch(.52 .11 140);--cream:oklch(.96 .022 90);
+--gut:clamp(18px,4.6vw,76px);--slab:Bevan,Rockwell,'Roboto Slab',Georgia,serif;--sans:Cabin,'Gill Sans','Trebuchet MS',Arial,sans-serif;--navh:66px}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:calc(var(--navh) - 2px);-webkit-text-size-adjust:100%;scrollbar-color:var(--ink) var(--sky)}
+.cine{scroll-behavior:smooth}
+body{font:500 1.125rem/1.5 var(--sans);color:var(--ink);background:var(--sky);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3{font-family:var(--slab);font-weight:400;line-height:1;text-wrap:balance;letter-spacing:-.012em}
+h2{font-size:clamp(2.7rem,6.3vw,6.2rem)}
+p{text-wrap:pretty}
+::selection{background:var(--ink);color:var(--saw)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dk :focus-visible{outline-color:var(--saw)}
+.skip{position:absolute;left:12px;top:-80px;z-index:90;background:var(--ink);color:var(--cream);padding:12px 18px}.skip:focus{top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:.5em 1.25em;border:0;border-radius:4px;font:400 1.2rem/1.1 var(--slab);text-decoration:none;background:var(--saw);color:var(--ink);cursor:pointer;transition:background-color .2s,transform .12s}
+.btn:active{transform:translateY(2px)}
+@media (hover:hover){.btn:hover{background:var(--cream)}}
+
+#nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--navh);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 var(--gut);background:var(--sky)}
+.mark{font:400 1.35rem/48px var(--slab);text-decoration:none;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2vw,32px);font-weight:700}
+.nav-links a{white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.nav-links a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.nav-links .tel{font:400 1.2rem/1 var(--slab)}
+.nav-toggle{display:none;width:48px;height:48px;margin-right:-10px;border:0;background:none;color:inherit;position:relative;z-index:62;cursor:pointer}
+.nav-toggle span{position:absolute;left:11px;right:11px;height:4px;background:currentColor;transition:transform .25s}
+.nav-toggle span:first-child{top:17px}.nav-toggle span:last-child{top:28px}
+.nav-toggle[aria-expanded=true] span:first-child{transform:translateY(5.5px) rotate(45deg)}
+.nav-toggle[aria-expanded=true] span:last-child{transform:translateY(-5.5px) rotate(-45deg)}
+@media (min-width:769px) and (max-width:1060px){.nav-links a[href="#climb"],.nav-links a[href="#pairs"]{display:none}}
+@media (max-width:768px){
+ :root{--navh:58px}
+ .nav-toggle{display:block}
+ .nav-links{position:fixed;inset:0;z-index:60;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;padding:var(--gut);background:var(--sky);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+ .nav-links.open{visibility:visible;opacity:1}
+ .nav-links a{font:400 2rem/1.1 var(--slab);min-height:56px}
+ .nav-links .tel{font-size:1.8rem;margin-top:16px}
+}
+
+/* tall */
+#top{position:relative;padding-top:var(--navh)}
+.stage{position:relative;overflow:clip;height:calc(100svh - var(--navh));min-height:540px;background:var(--sky)}
+.yard,.yard img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.yard img{object-fit:cover;object-position:0 100%}
+.stage:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 46% 62% at 90% 66%,oklch(.24 .05 155/.8) 30%,transparent)}
+h1{position:static;font-size:clamp(2.9rem,5.3vw,6rem)}
+.word{position:absolute;z-index:3;left:var(--gut);width:56vw;top:3.5%;height:86%}
+.word .all{position:absolute;inset:0;width:100%;height:100%}
+.cuts{z-index:2}html:not(.cine) .cuts{display:none}
+.rest{position:absolute;z-index:4;left:calc(var(--gut) + 59vw);right:calc(var(--gut)*.6);bottom:37%;color:var(--cream);line-height:.98}
+.sub{position:absolute;z-index:4;left:calc(var(--gut) + 59vw);right:var(--gut);top:66%;color:var(--cream);font-weight:600;font-size:clamp(1.0625rem,1.3vw,1.25rem)}
+.sub .btn{margin-top:18px}
+.open{padding:40px var(--gut)}
+.open p{margin-top:.7em;font-weight:700;font-size:1.25rem}
+#cv{display:none}
+.cine #top{height:330svh}
+.cine .stage{position:sticky;top:var(--navh)}
+.cine .word i{display:block;position:absolute;left:var(--x);width:var(--w)}
+.cine .word .u{top:0;height:var(--c);transform-origin:var(--o,100%) 100%;will-change:transform}
+.cine .word .s{top:var(--c);bottom:0}
+.word i img{width:100%;height:100%;max-width:none}
+.l0{--x:0.00%;--w:26.67%}.l1{--x:26.38%;--w:28.53%}.l2{--x:54.59%;--w:22.87%}.l3{--x:77.14%;--w:22.87%}
+@media (max-width:900px){.l0{--x:0.00%;--w:27.08%}.l1{--x:26.22%;--w:28.96%}.l2{--x:54.26%;--w:23.33%}.l3{--x:76.67%;--w:23.33%}}
+.word{--c:89.5%}
+.cine #cv{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+.cine .stage .open{position:absolute;z-index:2;inset:0 auto auto 0;padding:0;visibility:hidden}
+.cine .open h2{position:absolute;left:var(--gut);top:28px;width:calc(100vw - var(--gut)*2);font-size:min(7.4vw,13.4svh);line-height:.92}
+.cine .stage .open{width:100%;height:100%}
+.cine .open p{position:absolute;z-index:4;right:calc(var(--gut)*.6);left:calc(var(--gut) + 59vw);bottom:30%;margin:0;color:var(--cream);font:400 clamp(2.4rem,4.4vw,4.8rem)/1 var(--slab);letter-spacing:-.012em}
+@media (max-width:900px){
+ .word{--c:92.8%;left:4.5vw;width:91vw;top:12px;height:calc(100% - 280px)}
+ .stage:after{background:linear-gradient(transparent 52%,oklch(.24 .05 155/.78) 78%)}
+ .yard img{object-position:50% 100%}
+ .rest{left:4.5vw;right:4vw;bottom:auto;top:calc(100% - 256px);line-height:.92}
+ h1{font-size:clamp(2.7rem,13.4vw,6.4rem)}
+ .sub{left:4.5vw;right:4.5vw;top:auto;bottom:22px;font-size:1.0625rem;line-height:1.35}
+ .sub .btn{margin-top:12px}
+ .cine .open h2{left:4.5vw;top:24px;width:93vw;font-size:clamp(2.7rem,14.6vw,8rem)}
+ .cine .open p{left:4.5vw;right:4vw;bottom:auto;top:calc(100% - 220px);font-size:clamp(2.3rem,11.4vw,5rem)}
+}
+@media (min-width:600px) and (max-width:900px){h1{font-size:clamp(3rem,9.6vw,5.6rem)}.yard img{object-position:50% 14%}.cine .open h2{font-size:12vw}.rest{top:calc(100% - 252px)}}
+
+/* plain facts */
+#facts{background:var(--saw);padding:clamp(44px,5.4vw,88px) var(--gut)}
+#facts p{font:400 clamp(1.85rem,4.15vw,4.1rem)/1.14 var(--slab);letter-spacing:-.012em;max-width:23em}
+#facts a{text-decoration-thickness:.08em;white-space:nowrap}
+#facts .where{font:600 1.125rem/1.5 var(--sans);letter-spacing:0;margin-top:1.3em;max-width:44em}
+
+/* what is it doing */
+#what{padding:clamp(52px,6.6vw,108px) var(--gut)}
+.sym{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 clamp(28px,5vw,84px);margin-top:clamp(22px,3vw,48px);grid-auto-rows:auto}
+.sym button{grid-column:1;display:flex;align-items:center;min-height:clamp(66px,6.4vw,96px);padding:.35em 0;border:0;border-top:3px solid var(--ink);background:none;color:var(--ink);text-align:left;font:400 clamp(1.42rem,2.5vw,2.45rem)/1.1 var(--slab);letter-spacing:-.012em;cursor:pointer;transition:padding .25s cubic-bezier(.2,.8,.2,1),background-color .2s}
+.sym button[aria-expanded=true]{background:var(--ink);color:var(--saw);padding-left:.6em;padding-right:.5em}
+@media (hover:hover){.sym button[aria-expanded=false]:hover{padding-left:.35em}}
+.pan{grid-column:2;grid-row:1/span 7;align-self:start}
+.pan[hidden]{display:none}
+.pan img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:4px}
+.pan h3{font-size:clamp(1.7rem,2.5vw,2.5rem);margin-top:.7em}
+.pan p{margin-top:.5em;max-width:32em}
+.pan .btn{margin-top:20px;background:var(--ink);color:var(--saw)}
+@media (hover:hover){.pan .btn:hover{background:var(--cream);color:var(--ink)}}
+@media (max-width:820px){.sym{grid-template-columns:minmax(0,1fr)}.pan{grid-column:1;grid-row:auto;padding:18px 0 28px}.pan img{aspect-ratio:3/2}.pan .btn{width:100%}}
+
+/* before and after */
+#pairs{background:var(--ink);color:var(--cream);padding:clamp(52px,6.6vw,108px) var(--gut)}
+.head{max-width:62rem}.head p{margin-top:1rem}
+.prs{display:grid;grid-template-columns:1.2fr .8fr 1.3fr;gap:clamp(16px,2vw,32px);margin-top:clamp(24px,3vw,48px);align-items:start}
+.pr{margin:0}
+.pr .fr{position:relative;overflow:hidden;border-radius:4px;background:var(--ink2)}
+.pr picture{display:block}.pr img{width:100%;object-fit:cover;object-position:50% 0;aspect-ratio:var(--r)}
+.js .pr .b{position:absolute;inset:0;transform-origin:100% 100%;transition:transform .85s cubic-bezier(.55,.02,.85,.4),visibility 0s}
+.js .pr .b img{height:100%}
+.js .pr.down .b{transform:rotate(91deg);visibility:hidden;transition:transform .85s cubic-bezier(.55,.02,.85,.4),visibility 0s .85s}
+html:not(.cine) .pr .b{transition:none!important}
+.pr button{width:100%;margin-top:12px}
+.pr figcaption{margin-top:12px;font-weight:600}
+.pr figcaption b{font:400 1.25rem/1.2 var(--slab);display:block}
+html:not(.js) .pr button{display:none}
+@media (max-width:820px){.prs{grid-template-columns:1fr 1fr;gap:26px 14px}.pr{grid-column:1/-1}.pr:nth-child(2) .fr{--r:1}}
+
+/* up there */
+#climb{position:relative;color:var(--cream);background:var(--ink);overflow:clip}
+#climb img{width:100%;height:min(96svh,72vw);min-height:560px;object-fit:cover;object-position:50% 47%}
+#climb:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,oklch(.24 .05 155/.0) 45%,oklch(.22 .05 155/.82) 70%)}
+.up{position:absolute;z-index:2;right:var(--gut);width:min(38vw,34rem);bottom:clamp(36px,6vw,92px)}
+.up p{margin-top:1rem}
+@media (max-width:820px){#climb img{height:80svh;object-position:56% 50%}#climb:after{background:linear-gradient(transparent 46%,oklch(.22 .05 155/.9) 74%)}.up{left:var(--gut);width:auto;bottom:88px}}
+
+/* shadow */
+#tall{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);background:var(--pale)}
+#tall .ph{position:relative}
+#tall .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 30%}
+.meas{padding:clamp(48px,6vw,100px) var(--gut) clamp(48px,6vw,96px) clamp(26px,5vw,80px)}
+.meas h2{font-size:clamp(2.6rem,5.2vw,5.2rem)}
+.meas>p{margin-top:1rem;max-width:34em}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,200px);gap:clamp(18px,3vw,48px);margin-top:26px;align-items:end}
+.sl{display:block;font-weight:700;margin-bottom:12px}
+.sl span{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.sl b{font:400 1.35rem/1 var(--slab);white-space:nowrap}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:46px;background:none;cursor:pointer;margin:0;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--ink)}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(--ink)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;margin-top:-13px;background:var(--saw);border:5px solid var(--ink)}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--saw);border:5px solid var(--ink)}
+.scale{position:relative;height:clamp(230px,24vw,330px);border-bottom:6px solid var(--leaf);display:flex;align-items:flex-end;gap:12px}
+.scale .t{flex:1;min-width:0;width:0;height:86%;transform-origin:0 100%}
+.scale .me{width:12px;background:var(--ink);border-radius:6px 6px 0 0;position:relative;transform-origin:50% 100%;height:100%}
+.scale .mw{width:34px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-weight:700}
+.ans{font:400 clamp(2.1rem,3.6vw,3.6rem)/1.05 var(--slab);margin-top:22px}
+.ans+p{margin-top:.6rem;max-width:32em}
+.meas .btn{margin-top:20px;background:var(--ink);color:var(--saw)}
+@media (max-width:820px){#tall{grid-template-columns:minmax(0,1fr)}#tall .ph{height:46svh}#tall .ph img{object-position:50% 18%}.meas{padding:36px var(--gut) 52px}.two{grid-template-columns:minmax(0,1fr) 104px;gap:16px}.meas .btn{width:100%}}
+
+@media (min-width:600px) and (max-width:820px){.two{grid-template-columns:minmax(0,1fr) 190px;gap:36px}}
+
+/* contact */
+#contact{position:relative;background:var(--ink);color:var(--cream);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#contact .ph{position:relative;min-height:100%}
+#contact .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.con{padding:clamp(48px,6vw,100px) var(--gut) clamp(40px,5vw,80px) clamp(26px,5vw,80px)}
+.con h2{font-size:clamp(2.6rem,5vw,5rem)}
+.num{display:inline-block;font:400 clamp(2.1rem,4vw,3.9rem)/1 var(--slab);color:var(--saw);text-decoration:none;white-space:nowrap;margin:.6em 0 .2em;padding:6px 0}
+.con form{display:grid;gap:14px;margin-top:24px}
+.con label{font-weight:700;display:grid;gap:6px}
+input.t,textarea{font:500 1.0625rem/1.4 var(--sans);color:var(--ink);background:var(--cream);border:0;border-radius:4px;padding:13px 14px;width:100%;min-height:52px}
+textarea{min-height:118px;resize:vertical}
+#msg{font-weight:700;min-height:1.5em}
+@media (max-width:820px){#contact{grid-template-columns:minmax(0,1fr)}#contact .ph{min-height:0;height:34svh}.con{padding:36px var(--gut) 44px}.con .btn{width:100%}}
+.logs{background:linear-gradient(var(--ink) 82%,var(--leaf) 82%);padding:0 var(--gut)}
+.logs img{width:100%;height:clamp(150px,21vw,300px);max-width:none}
+footer{padding:22px var(--gut) 34px;display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;font-weight:600;background:var(--sky)}
+footer a{display:inline-flex;min-height:44px;align-items:center}
+footer .by{margin-left:auto}
+#dock{display:none}
+@media (max-width:768px){
+ #dock{position:fixed;inset:auto 0 0;z-index:40;display:grid;grid-template-columns:1fr 1.25fr;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:var(--ink);transition:transform .3s,visibility .3s}
+ #dock.off{transform:translateY(110%);visibility:hidden}
+ #dock a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:4px;font:400 1.08rem/1 var(--slab);text-decoration:none;background:var(--cream);color:var(--ink)}
+ #dock a+a{background:var(--saw)}
+ footer{padding-bottom:30px}footer .by{margin-left:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#what">Skip to what the tree is doing</a>
+<nav id="nav" aria-label="Main">
+ <a class="mark" href="#top">West Valley Tree</a>
+ <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+ <div class="nav-links" id="links"><a href="#what">What we do</a><a href="#pairs">Before and after</a><a href="#climb">Up there</a><a href="#tall">How tall is it?</a><a href="#contact">Free estimate</a><a class="tel" href="tel:+15099615496">(509) 961-5496</a></div>
+</nav>
+<main>
+<section id="top" aria-label="From tall tree to open sky">
+ <div class="stage">
+  <picture class="yard"><source media="(max-width:900px)" type="image/avif" srcset="assets/lawnp-480.avif 480w, assets/lawnp-800.avif 800w, assets/lawnp-1200.avif 1200w" sizes="100vw"><source type="image/avif" srcset="assets/lawnd-800.avif 800w, assets/lawnd-1200.avif 1200w, assets/lawnd-1920.avif 1920w" sizes="100vw"><img src="assets/lawnd-800.webp" width="1920" height="1200" alt="A green lawn beside a tall arborvitae hedge under a wide blue sky"></picture>
+  <h1><span class="word"><picture><source media="(max-width:900px)" srcset="assets/pword.webp"><img class="all" src="assets/dword.webp" width="1500" height="1180" alt="Tall" fetchpriority="high"></picture></span> <span class="rest">trees come down.</span></h1>
+  <div class="word cuts" aria-hidden="true"><i class="l0 s" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/p0st.webp"><img src="assets/d0st.webp" alt=""></picture></i><i class="l0 u" aria-hidden="true" style="--o:67%"><picture><source media="(max-width:900px)" srcset="assets/p0up.webp"><img src="assets/d0up.webp" alt=""></picture></i><i class="l1 s" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/p1st.webp"><img src="assets/d1st.webp" alt=""></picture></i><i class="l1 u" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/p1up.webp"><img src="assets/d1up.webp" alt=""></picture></i><i class="l2 s" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/p2st.webp"><img src="assets/d2st.webp" alt=""></picture></i><i class="l2 u" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/p2up.webp"><img src="assets/d2up.webp" alt=""></picture></i><i class="l3 s" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/p3st.webp"><img src="assets/d3st.webp" alt=""></picture></i><i class="l3 u" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/p3up.webp"><img src="assets/d3up.webp" alt=""></picture></i></div>
+  <div class="sub"><p>Removal, trimming and stumps around Yakima.</p><a class="btn" href="#contact">Get a free estimate</a></div>
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="open"><h2>Look at all that sky.</h2><p id="gone">We grind the stumps, too.</p></div>
+ </div>
+</section>
+
+<section id="facts"><p>Estimates are free. Call or text <a href="tel:+15099615496">(509)&nbsp;961-5496</a>, 9 to 5, and always available after hours. Veterans get 10% off.</p>
+<p class="where">Yakima, West Valley, Union Gap, Selah, Naches, Toppenish, Wapato and the places in between. Homes and businesses.</p></section>
+
+<section id="what">
+ <h2>What is the tree doing?</h2>
+ <div class="sym" id="sym">
+  <button type="button" aria-expanded="true" aria-controls="p1">Dying, or already dead</button>
+  <div class="pan" id="p1"><picture><source type="image/avif" srcset="assets/climb-480.avif 480w, assets/climb-800.avif 800w, assets/climb-1200.avif 1200w" sizes="(max-width:820px) 92vw, 42vw"><img loading="lazy" decoding="async" src="assets/climb-800.webp" width="800" height="1067" alt="A climber on ropes between two huge cut back trunks"></picture><h3>Tree removal</h3><p>We take it down, one piece at a time when it has to be.</p><a class="btn" href="#contact" data-say="We have a dead or dying tree to remove.">Ask about a removal</a></div>
+  <button type="button" aria-expanded="false" aria-controls="p2">Leaning at something</button>
+  <div class="pan" id="p2" hidden><picture><source type="image/avif" srcset="assets/top-480.avif 480w, assets/top-800.avif 800w, assets/top-1200.avif 1200w" sizes="(max-width:820px) 92vw, 42vw"><img loading="lazy" decoding="async" src="assets/top-1200.webp" width="1200" height="1500" alt="A climber at the top of a bare trunk lowering a cut section on a rope"></picture><h3>Hazardous tree removal</h3><p>Keep people and cars out from under it and call, any hour. If it touches a power line, stay well back and call the power company first.</p><a class="btn" href="tel:+15099615496">Call (509) 961-5496</a></div>
+  <button type="button" aria-expanded="false" aria-controls="p3">Growing too big for its spot</button>
+  <div class="pan" id="p3" hidden><picture><source type="image/avif" srcset="assets/bucket-480.avif 480w, assets/bucket-800.avif 800w" sizes="(max-width:820px) 92vw, 42vw"><img loading="lazy" decoding="async" src="assets/bucket-800.webp" width="800" height="800" alt="A bucket lift raised into the side of a large leafy tree"></picture><h3>Trimming, thinning and pruning</h3><p>Keep the tree and lose the part that is in the way.</p><a class="btn" href="#contact" data-say="We have a tree that needs trimming or thinning.">Ask about trimming</a></div>
+  <button type="button" aria-expanded="false" aria-controls="p4">Taking over the sidewalk</button>
+  <div class="pan" id="p4" hidden><picture><source type="image/avif" srcset="assets/arbs-480.avif 480w, assets/arbs-800.avif 800w" sizes="(max-width:820px) 92vw, 42vw"><img loading="lazy" decoding="async" src="assets/arbs-800.webp" width="800" height="1067" alt="A big arborvitae trimmed square at the edge of a street"></picture><h3>Shrubs and arbs</h3><p>Trimmed back into shape, or taken out.</p><a class="btn" href="#contact" data-say="We have shrubs or arbs to trim or remove.">Ask about shrubs and arbs</a></div>
+  <button type="button" aria-expanded="false" aria-controls="p5">Gone, except for the stump</button>
+  <div class="pan" id="p5" hidden><picture><source type="image/avif" srcset="assets/stump-480.avif 480w, assets/stump-800.avif 800w" sizes="(max-width:820px) 92vw, 42vw"><img loading="lazy" decoding="async" src="assets/stump-800.webp" width="800" height="600" alt="A very wide stump cut low, with sawdust all around it"></picture><h3>Stump grinding</h3><p>We grind it down so you can use that corner of the yard again.</p><a class="btn" href="#contact" data-say="We have a stump to grind.">Ask about a stump</a></div>
+  <button type="button" aria-expanded="false" aria-controls="p6">Fine. It is the snow.</button>
+  <div class="pan" id="p6" hidden><h3>Snow plowing</h3><p>In winter we plow, too. Tell us where and how big the driveway or lot is.</p><a class="btn" href="#contact" data-say="We need snow plowing.">Ask about plowing</a></div>
+ </div>
+</section>
+
+<section id="pairs" class="dk">
+ <div class="head"><h2>Tip the before out of the way.</h2><p>Three real jobs. Press the button under a picture to see it afterward.</p></div>
+ <div class="prs">
+  <figure class="pr" style="--r:916/850"><div class="fr"><picture class="b"><source type="image/avif" srcset="assets/birch1-480.avif 480w, assets/birch1-916.avif 916w" sizes="(max-width:820px) 92vw, 40vw"><img loading="lazy" decoding="async" src="assets/birch1-800.webp" width="800" height="742" alt="A tall ragged birch standing over a clipped hedge and a house"></picture><picture class="a"><source type="image/avif" srcset="assets/birch2-480.avif 480w, assets/birch2-916.avif 916w" sizes="(max-width:820px) 92vw, 40vw"><img loading="lazy" decoding="async" src="assets/birch2-800.webp" width="800" height="742" alt="The same hedge and house with the birch gone and open sky above"></picture></div><button class="btn" type="button" aria-pressed="false" data-t="Take it down">Take it down</button><figcaption><b>A birch behind a hedge</b><span class="now" role="status">Before</span>. Too tall for the house. Removed.</figcaption></figure>
+  <figure class="pr" style="--r:916/1100"><div class="fr"><picture class="b"><source type="image/avif" srcset="assets/nat1-480.avif 480w, assets/nat1-916.avif 916w" sizes="(max-width:820px) 92vw, 28vw"><img loading="lazy" decoding="async" src="assets/nat1-800.webp" width="800" height="1187" alt="Three birches grown thick together against the house"></picture><picture class="a"><source type="image/avif" srcset="assets/nat2-480.avif 480w, assets/nat2-916.avif 916w" sizes="(max-width:820px) 92vw, 28vw"><img loading="lazy" decoding="async" src="assets/nat2-800.webp" width="800" height="1187" alt="The same birches thinned so light comes through"></picture></div><button class="btn" type="button" aria-pressed="false" data-t="Thin it out">Thin it out</button><figcaption><b>A natural look prune</b><span class="now" role="status">Before</span>. Thinned out, still itself.</figcaption></figure>
+  <figure class="pr" style="--r:900/500"><div class="fr"><picture class="b"><source type="image/avif" srcset="assets/hedge1-480.avif 480w, assets/hedge1-900.avif 900w" sizes="(max-width:820px) 96vw, 58vw"><img loading="lazy" decoding="async" src="assets/hedge1-800.webp" width="800" height="1208" alt="Overgrown small trees hiding the front of a house"></picture><picture class="a"><source type="image/avif" srcset="assets/hedge2-480.avif 480w, assets/hedge2-900.avif 900w" sizes="(max-width:820px) 96vw, 58vw"><img loading="lazy" decoding="async" src="assets/hedge2-800.webp" width="800" height="1208" alt="The same small trees pruned back above a trimmed hedge"></picture></div><button class="btn" type="button" aria-pressed="false" data-t="Prune it">Prune it</button><figcaption><b>Overgrown by the walk</b><span class="now" role="status">Before</span>. Pruned back to size.</figcaption></figure>
+ </div>
+</section>
+
+<section id="climb" class="dk">
+ <picture><source type="image/avif" srcset="assets/climb-800.avif 800w, assets/climb-1200.avif 1200w" sizes="(max-width:820px) 160vw, 100vw"><img loading="lazy" decoding="async" src="assets/climb-800.webp" width="1200" height="1600" alt="A climber in a bright green shirt hangs on ropes high between two enormous trunks"></picture>
+ <div class="up"><h2>Somebody has to go up there.</h2><p>We will. And we stay in constant communication with you until the job is done.</p></div>
+</section>
+
+<section id="tall">
+ <div class="ph"><picture><source type="image/avif" srcset="assets/shadow-480.avif 480w, assets/shadow-800.avif 800w, assets/shadow-1200.avif 1200w" sizes="(max-width:820px) 100vw, 48vw"><img loading="lazy" decoding="async" src="assets/shadow-800.webp" width="1200" height="1250" alt="The long shadow of a man holding a pole, falling across ground covered in wood chips"></picture></div>
+ <div class="meas">
+  <h2>How tall is it? Ask its shadow.</h2>
+  <p>On a sunny day, count the steps along your own shadow. Then count the steps along the tree’s, from the trunk to the tip.</p>
+  <div class="two">
+   <div>
+    <label class="sl"><span>You are <b id="o1">5 ft 8</b></span><input type="range" id="r1" min="54" max="80" value="68"></label>
+    <label class="sl"><span>Your shadow <b id="o2">3 steps</b></span><input type="range" id="r2" min="1" max="10" step=".5" value="3"></label>
+    <label class="sl"><span>Its shadow <b id="o3">30 steps</b></span><input type="range" id="r3" min="2" max="60" value="30"></label>
+   </div>
+   <div class="scale" aria-hidden="true"><img class="t" src="assets/pword.webp" loading="lazy" width="960" height="1300" alt=""><div class="mw">You<div class="me" id="me"></div></div></div>
+  </div>
+  <p class="ans" aria-live="polite">About <span id="ht">55</span> feet tall.</p>
+  <p>If it came down in one piece, anything within <span id="rc">55</span> feet of the trunk could be under it. This is a rough guess on flat ground. We look at it in person for the estimate.</p>
+  <a class="btn" href="#contact" id="sendh">Send us that height</a>
+ </div>
+</section>
+
+<section id="contact" class="dk">
+ <div class="ph"><picture><source type="image/avif" srcset="assets/wood-480.avif 480w, assets/wood-800.avif 800w, assets/wood-1200.avif 1200w" sizes="(max-width:820px) 100vw, 60vw"><img loading="lazy" decoding="async" src="assets/wood-800.webp" width="1200" height="1088" alt="A big pile of fresh split wood on the grass"></picture></div>
+ <div class="con">
+  <h2>Which one is coming down?</h2>
+  <a class="num" href="tel:+15099615496">(509) 961-5496</a>
+  <p>Call or <a href="sms:+15099615496">text a photo of the tree</a>. 9 to 5, and always available after hours.</p>
+  <form id="form" novalidate>
+   <label>Your name<input class="t" name="name" autocomplete="name"></label>
+   <label>Phone or email<input class="t" name="reach" autocomplete="tel"></label>
+   <label>The tree, and where it is<textarea id="want" name="want"></textarea></label>
+   <button class="btn" type="submit">Ask for a free estimate</button><p id="msg" role="status"></p>
+  </form>
+ </div>
+</section>
+<div class="logs" aria-hidden="true"><img src="assets/stack.webp" width="1300" height="960" loading="lazy" alt=""></div>
+</main>
+<footer><span>West Valley Tree Service LLC, 190 Lynch Rd, Yakima</span><a href="mailto:westvalleytreeservicellc@gmail.com">westvalleytreeservicellc@gmail.com</a><a href="https://www.instagram.com/westvalleytreeservicellc">Instagram</a><span class="by">Site concept by Foresight Productions</span></footer>
+<div id="dock" class="off"><a href="tel:+15099615496">Call us</a><a href="#contact">Free estimate</a></div>
+<script defer src="assets/lib/gsap.min.js"></script>
+<script defer src="assets/lib/ScrollTrigger.min.js"></script>
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],R=document.documentElement;R.classList.add('js');
+/* menu */
+const tog=$('.nav-toggle'),links=$('#links'),menu=o=>{links.classList.toggle('open',o);tog.setAttribute('aria-expanded',o);tog.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':''};
+tog.onclick=()=>menu(tog.getAttribute('aria-expanded')!=='true');
+links.onclick=e=>{if(e.target.closest('a'))menu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){menu(false);tog.focus()}});
+/* what the visitor told us goes into the form, unless they typed there */
+const want=$('#want');let say='',high='',put='';
+const fill=()=>{const v=[say,high].filter(Boolean).join(' ');if(!want.value||want.value===put){want.value=v;put=v}};
+/* symptoms */
+const bs=$$('#sym button');bs.forEach(b=>b.onclick=()=>{const was=b.getAttribute('aria-expanded')==='true',wide=innerWidth>820;if(was&&wide)return;const y=b.getBoundingClientRect().top;
+ bs.forEach(x=>{const o=x===b&&!was;x.setAttribute('aria-expanded',o);$('#'+x.getAttribute('aria-controls')).hidden=!o});const d=b.getBoundingClientRect().top-y;if(d)scrollBy({top:d,behavior:'instant'})});
+$$('[data-say]').forEach(a=>a.addEventListener('click',()=>{say=a.dataset.say;fill()}));
+/* pairs */
+$$('.pr').forEach(p=>{const b=$('button',p),w=$('.now',p);p.set=o=>{p.classList.toggle('down',o);b.setAttribute('aria-pressed',o);b.textContent=o?'Stand it back up':b.dataset.t;w.textContent=o?'After':'Before'};b.onclick=()=>{p.touched=1;p.set(!p.classList.contains('down'))}});
+if(R.classList.contains('cine')&&'IntersectionObserver'in window){const f=$('.pr'),io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();setTimeout(()=>{if(!f.touched)f.set(true)},1300)}},{threshold:.75});io.observe($('.fr',f))}
+/* shadow */
+const r=[1,2,3].map(i=>$('#r'+i));const calc=()=>{const h=+r[0].value,a=+r[1].value,t=+r[2].value,ft=Math.max(1,Math.round(h/12*t/a)),st=n=>`${n} step${n===1?'':'s'}`;
+ $('#o1').textContent=`${Math.floor(h/12)} ft ${h%12}`;$('#o2').textContent=st(a);$('#o3').textContent=st(t);$('#ht').textContent=$('#rc').textContent=ft;
+ const m=Math.max(ft,h/12)/.86;$('.scale .t').style.transform=`scaleY(${ft/m/.86})`;$('#me').style.height=Math.max(1.5,h/12/m*100)+'%';return ft};
+r.forEach(e=>e.oninput=calc);calc();$('#sendh').onclick=()=>{high=`It is about ${calc()} feet tall.`;fill()};
+/* form */
+$('#form').onsubmit=e=>{e.preventDefault();$('#msg').textContent='This is a preview, so the form is not connected yet. Call (509) 961-5496.'};
+/* phone bar */
+const dock=$('#dock');let past=false,form=false;const dk=()=>dock.classList.toggle('off',!past||form);
+if('IntersectionObserver'in window)new IntersectionObserver(e=>{form=e[0].isIntersecting||e[0].boundingClientRect.top<0;dk()},{rootMargin:'0px 0px -12% 0px'}).observe($('.con'));
+const os=()=>{const p=scrollY>innerHeight*.62;if(p!==past){past=p;dk()}};addEventListener('scroll',os,{passive:true});os();
+
+/* fell it */
+addEventListener('DOMContentLoaded',()=>{
+ if(!R.classList.contains('cine'))return;
+ if(!window.gsap||!window.ScrollTrigger){R.classList.remove('cine');return}
+ gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+ const st=$('.stage'),wd=$('.word'),all=$('.all'),up=$$('.word .u'),sp=$$('.word .s'),rest=$('.rest'),sub=$('.sub'),op=$('.open'),oh=$('.open h2'),gone=$('#gone'),yard=$('.yard img'),cv=$('#cv'),c=cv.getContext('2d');
+ const s={cut:0,grind:0,land:0,haul:0,open:0};let W=0,H=0,D=1,B=null,P=[],Q=[];
+ let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ const cols=['#f3dca8','#e2bd78','#c99a55','#fbecc9'];
+ const size=()=>{W=st.clientWidth;H=st.clientHeight;D=Math.min(devicePixelRatio||1,1.5);cv.width=W*D;cv.height=H*D;const small=W<=900,x=wd.offsetLeft,w=wd.offsetWidth,y=wd.offsetTop,h=wd.offsetHeight,cut=small?.928:.895;
+  B={x,w,base:y+h,cut:y+h*cut,u:small?1:1.5};seed=7;const n=small?420:800;
+  /* born: when, from: where along the word, then a throw and a place to land */
+  P=Array.from({length:n},()=>({b:rnd(),vx:-(.05+rnd()*.34)*w,up:(.04+rnd()*.22)*H,gy:rnd(),z:(.9+rnd()*1.7)*B.u,k:cols[rnd()*4|0]}));
+  Q=Array.from({length:Math.round(n*1.5)},()=>({b:rnd(),f:rnd(),vx:(rnd()-.42)*.42*w,up:(.05+rnd()*.3)*H,gy:rnd(),z:(1+rnd()*1.9)*B.u,k:cols[rnd()*4|0]}));draw()};
+ const bits=(A,p,X,Y,g)=>{for(const o of A){const t=(p*1.22-o.b)/.22;if(t<=0)continue;const a=Math.min(1,t),x=X(o)+o.vx*a,gy=B.base+(o.gy-.25)*g,y=Y+(gy-Y)*a*a-o.up*4*a*(1-a);c.fillStyle=o.k;c.fillRect(x,y,o.z*1.5,o.z)}};
+ const draw=()=>{const k=s.cut;all.style.clipPath=k>0?`inset(0 0 0 ${k*100}%)`:'none';all.style.visibility=k>=1?'hidden':'visible';
+  sp.forEach((e,i)=>e.style.clipPath=s.grind?`inset(${Math.max(0,Math.min(1,s.grind*1.6-i*.2))*101}% -10% 0 -10%)`:'none');
+  c.setTransform(D,0,0,D,0,0);c.clearRect(0,0,W,H);
+  if(k>0){bits(P,k,o=>B.x+B.w*o.b,B.cut,H*.07);if(k<1){c.fillStyle='#fbecc9';c.fillRect(B.x,B.cut-1.5,B.w*k,3)}}
+  if(s.grind>0)bits(Q,s.grind,o=>B.x+B.w*(.03+.94*Math.min(1,o.b*.8+o.f*.2)),(B.cut+B.base)/2,H*.075);
+ };
+ size();let to;addEventListener('resize',()=>{if(st.clientWidth===W&&Math.abs(st.clientHeight-H)<2)return;clearTimeout(to);to=setTimeout(size,80)});
+ const tl=gsap.timeline({defaults:{ease:'none'},onUpdate:draw,scrollTrigger:{trigger:'#top',start:'top top',end:'bottom bottom',scrub:.3,invalidateOnRefresh:true}});
+ tl.to(s,{cut:1,duration:.19},.03).to([rest,sub],{autoAlpha:0,duration:.05},.235);
+ [3,2,1,0].forEach((i,n)=>{const a=.235+n*.026;tl.to(up[i],{rotation:91,duration:.135,ease:'power2.in'},a).to(up[i],{rotation:87.5,duration:.012,ease:'power1.out'},a+.135).to(up[i],{rotation:90,duration:.012,ease:'power1.in'},a+.147)
+  .to(yard,{y:5,duration:.006},a+.135).to(yard,{y:0,duration:.012},a+.141).to(up[i],{x:()=>innerWidth*1.25,duration:.12,ease:'power2.in'},.475+n*.016)});
+ tl.set(op,{visibility:'visible'},.5).fromTo(oh,{autoAlpha:0,y:46},{autoAlpha:1,y:0,duration:.09,ease:'power2.out'},.53).fromTo(gone,{autoAlpha:0},{autoAlpha:1,duration:.05},.69).to(s,{grind:1,duration:.2},.7).to({},{duration:.09},.91);
+ $('.sub').addEventListener('focusin',()=>{if(s.cut>.5)scrollTo({top:0,behavior:'auto'})});
+});
+})();
+</script>
+</body>
+</html>
